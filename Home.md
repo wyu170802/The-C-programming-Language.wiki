@@ -28,7 +28,7 @@ By the way，在GitHub上面有很多666的C语言项目，从大家的课程设
 
 2. 篇幅比较长的Git教程，教大家如何使用Git和GitHub（学GitHub的看这个）：[Git教程](https://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
-3. 想要将代码提交上来给大家欣赏的看这个（看之前先看2）：[GitHub上如何进行PR(Pull Request)操作](http://blog.csdn.net/qq_33429968/article/details/62219783)
+3. 想要将代码提交上来给大家欣赏的看这个（看之前先看2，可能理解难度较大）：[GitHub上如何进行PR(Pull Request)操作](http://blog.csdn.net/qq_33429968/article/details/62219783)
 
 ### 最后
 1. 学长未必都是对的，有错误请大家及时指出来。
